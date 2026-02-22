@@ -1,0 +1,1 @@
+Using chat is using snapshot for India or else.
